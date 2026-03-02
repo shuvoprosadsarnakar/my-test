@@ -9,7 +9,6 @@ import 'package:tsl_flutter_template/presentation/screen/transaction/components/
 import 'package:tsl_flutter_template/presentation/screen/transaction/components/transaction_search_bar.dart';
 import 'package:tsl_flutter_template/presentation/screen/transaction/cubits/transaction_cubit.dart';
 import 'package:tsl_flutter_template/presentation/screen/transaction/cubits/transaction_state.dart';
-import 'package:tsl_flutter_template/presentation/theme/base/theme_extension.dart';
 import 'package:tsl_flutter_template/presentation/theme/text/app_text.dart';
 
 class TransactionPortraitView extends StatefulWidget {
@@ -131,7 +130,6 @@ class _EmptyView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
-    final textTheme = Theme.of(context).textTheme;
 
     return Center(
       child: Padding(
@@ -146,11 +144,11 @@ class _EmptyView extends StatelessWidget {
               size: 64,
               color: colorScheme.outlineVariant,
             ),
-            const SizedBox(height: 16),
+            SizedBox(height: AppConstant.verticalGap16),
             AppText.titleLarge(
               isSearchActive ? 'No results found' : 'No transactions yet',
             ),
-            const SizedBox(height: 8),
+            SizedBox(height: AppConstant.verticalGap8),
             AppText.titleLarge(
               isSearchActive
                   ? 'Try a different search term.'
@@ -173,7 +171,6 @@ class _ErrorView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
-    final textTheme = Theme.of(context).textTheme;
 
     return Center(
       child: Padding(
@@ -194,27 +191,18 @@ class _ErrorView extends StatelessWidget {
                 color: colorScheme.onErrorContainer,
               ),
             ),
-            const SizedBox(height: 20),
-            AppText.titleLarge(
-              'Something went wrong',
-              style: textTheme.titleMedium?.copyWith(
-                fontWeight: FontWeight.w700,
-                color: colorScheme.onSurface,
-              ),
-            ),
+            SizedBox(height: AppConstant.verticalGap20),
+            AppText.titleLarge('Something went wrong'),
 
-            const SizedBox(height: 28),
+            SizedBox(height: AppConstant.verticalGap20),
             FilledButton.icon(
               onPressed: onRetry,
               icon: const Icon(Icons.refresh_rounded, size: 18),
-              label: AppText.titleLarge(
-                'Retry',
-                color: context.colors.onPrimary,
-              ),
+              label: AppText.titleLarge('Retry', color: colorScheme.onPrimary),
               style: FilledButton.styleFrom(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 28,
-                  vertical: 12,
+                padding: EdgeInsets.symmetric(
+                  horizontal: AppConstant.horizontalGap20,
+                  vertical: AppConstant.verticalGap12,
                 ),
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(12),
