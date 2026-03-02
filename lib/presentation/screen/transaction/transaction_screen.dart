@@ -4,9 +4,8 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:tsl_flutter_template/core/injector/injector.dart';
 import 'package:tsl_flutter_template/presentation/screen/transaction/cubits/transaction_cubit.dart';
 import 'package:tsl_flutter_template/presentation/screen/transaction/listeners/transaction_listener.dart';
+import 'package:tsl_flutter_template/presentation/screen/transaction/transaction_portrait_view.dart';
 import 'package:tsl_flutter_template/presentation/widgets/widgets.dart';
-
-import 'transaction_portrait_view.dart';
 
 @RoutePage()
 class TransactionScreen extends Screen {

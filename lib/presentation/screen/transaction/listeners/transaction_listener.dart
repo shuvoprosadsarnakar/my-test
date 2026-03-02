@@ -8,11 +8,16 @@ import 'package:tsl_flutter_template/presentation/screen/auth/cubits/auth_cubit.
 import 'package:tsl_flutter_template/presentation/screen/auth/cubits/auth_state.dart';
 import 'package:tsl_flutter_template/presentation/widgets/snack_bars/_error_snack_bar.dart';
 
-class TransactionListener extends StatelessWidget {
+class TransactionListener extends StatefulWidget {
   const TransactionListener({super.key, required this.child});
 
   final Widget child;
 
+  @override
+  State<TransactionListener> createState() => _TransactionListenerState();
+}
+
+class _TransactionListenerState extends State<TransactionListener> {
   void _onAuthStateChange(BuildContext context, AuthState state) {
     if (state.status.isSuccess) {
       context.router.replaceAll([const TransactionRoute()]);
@@ -35,7 +40,7 @@ class TransactionListener extends StatelessWidget {
       listenWhen: (prev, curr) =>
           prev.status.runtimeType != curr.status.runtimeType,
       listener: _onAuthStateChange,
-      child: child,
+      child: widget.child,
     );
   }
 }

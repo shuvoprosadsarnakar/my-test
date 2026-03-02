@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:tsl_flutter_template/core/constants/app_constant.dart';
 import 'package:tsl_flutter_template/presentation/screen/auth/cubits/auth_cubit.dart';
 import 'package:tsl_flutter_template/presentation/screen/auth/cubits/auth_state.dart';
 
@@ -65,28 +66,22 @@ class _LoginPortraitViewState extends State<LoginPortraitView> {
           body: SafeArea(
             child: Center(
               child: SingleChildScrollView(
-                padding: const EdgeInsets.symmetric(horizontal: 28),
+                padding: EdgeInsets.symmetric(
+                  horizontal: AppConstant.horizontalGap20,
+                ),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   children: [
-                    const SizedBox(height: 6),
-                    Text(
-                      'Sign in to your account',
-                      style: TextStyle(
-                        fontSize: 14,
-                        color: Colors.blue.shade100,
-                      ),
-                    ),
-                    const SizedBox(height: 48),
-
                     Card(
                       elevation: 8,
                       shadowColor: Colors.blue.shade100,
                       shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(24),
+                        borderRadius: BorderRadius.circular(
+                          AppConstant.borderRadius16,
+                        ),
                       ),
                       child: Padding(
-                        padding: const EdgeInsets.all(28),
+                        padding: EdgeInsets.all(AppConstant.horizontalGap20),
                         child: Form(
                           key: _formKey,
                           child: Column(
@@ -114,7 +109,7 @@ class _LoginPortraitViewState extends State<LoginPortraitView> {
                                 ),
                               ),
 
-                              const SizedBox(height: 22),
+                              SizedBox(height: AppConstant.verticalGap20),
 
                               Text(
                                 'PIN  (4–6 digits)',
@@ -124,7 +119,7 @@ class _LoginPortraitViewState extends State<LoginPortraitView> {
                                   color: Colors.blue.shade800,
                                 ),
                               ),
-                              const SizedBox(height: 8),
+                              SizedBox(height: AppConstant.verticalGap8),
                               TextFormField(
                                 controller: _pinController,
                                 validator: _validatePin,
@@ -157,7 +152,7 @@ class _LoginPortraitViewState extends State<LoginPortraitView> {
                                 ),
                               ),
 
-                              const SizedBox(height: 12),
+                              SizedBox(height: AppConstant.verticalGap12),
 
                               ElevatedButton(
                                 onPressed: isLoading ? null : _submit,
@@ -178,7 +173,7 @@ class _LoginPortraitViewState extends State<LoginPortraitView> {
                       ),
                     ),
 
-                    const SizedBox(height: 28),
+                    SizedBox(height: AppConstant.verticalGap20),
                   ],
                 ),
               ),

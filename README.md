@@ -1,3 +1,19 @@
+## Login credentials
+email: brain@station.com
+password: 1234
+
+###
+App follows clean architecture principles and separates code into three layers: data, domain and presentation. On the limited time
+provide I was able to complete the following tasks:
+ - login, validate form inputs, generate and persist session token 
+ - logout, remove session token 
+ - show transaction as list 
+I have made centralized network client using dio and retrofit and as instructed I did typed error handling. 
+I have managed to write testable, readable and maintainable code but due to time limit I was unable to write any test cases. 
+
+
+
+
 ## 1. Initial Setup
 
 To get started with the project, run the following commands:
@@ -78,3 +94,4 @@ This command automatically generates all required files for a new feature, follo
 Architecture principles, including the **domain**, **data**, and **presentation** layers.
 
 ---
+
