@@ -1,18 +1,30 @@
-## Login credentials
-email: brain@station.com
-password: 1234
+## Login Credentials
+| Field | Value |
+|-------|-------|
+| Email | brain@station.com |
+| PIN | 1234 |
 
-###
-App follows clean architecture principles and separates code into three layers: data, domain and presentation. On the limited time
-provided I was able to complete the following tasks:
- - login, validate form inputs, generate and persist session token 
- - logout, remove session token 
- - show transaction as list 
-I have made centralized network client using dio and retrofit and as instructed I did typed error handling. 
-I have managed to write testable, readable and maintainable code but due to time limit I was unable to write any test cases. 
+## Overview
 
+The app is built on Clean Architecture, with a clear separation across **data**, **domain**, and **presentation** layers. Networking is handled through a centralised Dio + Retrofit client with typed error handling via a sealed `ResponseError` class.
 
+## Completed Features
 
+- **Authentication** — form validation, session token generation and secure persistence via Keychain (iOS) / Keystore (Android)
+- **Logout** — secure token removal with navigation back to login
+- **Transactions** — list view with pull-to-refresh, local search, and error/empty states
+
+## Notes
+
+The codebase is structured for testability and maintainability. Unit and widget tests were scoped out due to time constraints but the architecture is fully test-ready.
+
+### Security issues 🔴
+1. Hardcoded credentials in source
+   Mock email and PIN are embedded in the binary and can be extracted from any APK/IPA with basic tooling. Credentials must never live in source code.
+2. Plain-text PIN comparison
+   PINs are compared as raw strings. stored PINs must be hashed.
+3. Token trusted without validation
+   Any non-empty string in secure storage is accepted as a valid session. On a jailbroken/rooted device an attacker can write an arbitrary value and reach isSuccess. The token must be validated (JWT expiry or a /me call) before trusting it.
 
 ## 1. Initial Setup
 
