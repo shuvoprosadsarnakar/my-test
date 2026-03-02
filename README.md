@@ -9,10 +9,6 @@
 The app is built on Clean Architecture, with a clear separation across **data**, **domain**, and **presentation** layers. Networking is handled through a centralised Dio + Retrofit client with typed error handling via a sealed `ResponseError` class.
 This uses flutter_bloc for state management, auto_route for navigation and injectable plus getIt for dependency injection.
 
-## Features
-
-
-
 ## Completed Features
 
 - **Authentication** — form validation, session token generation and secure persistence via Keychain (iOS) / Keystore (Android)
