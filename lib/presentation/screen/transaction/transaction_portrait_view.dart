@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:tsl_flutter_template/core/constants/app_constant.dart';
 import 'package:tsl_flutter_template/core/error/response_error.dart';
 import 'package:tsl_flutter_template/core/state_status/base_status.dart';
 import 'package:tsl_flutter_template/domain/entity/base/base_entity.dart';
@@ -8,6 +9,8 @@ import 'package:tsl_flutter_template/presentation/screen/transaction/components/
 import 'package:tsl_flutter_template/presentation/screen/transaction/components/transaction_search_bar.dart';
 import 'package:tsl_flutter_template/presentation/screen/transaction/cubits/transaction_cubit.dart';
 import 'package:tsl_flutter_template/presentation/screen/transaction/cubits/transaction_state.dart';
+import 'package:tsl_flutter_template/presentation/theme/base/theme_extension.dart';
+import 'package:tsl_flutter_template/presentation/theme/text/app_text.dart';
 
 class TransactionPortraitView extends StatefulWidget {
   const TransactionPortraitView({super.key});
@@ -47,7 +50,6 @@ class _TransactionPortraitViewState extends State<TransactionPortraitView> {
   @override
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
-    final textTheme = Theme.of(context).textTheme;
 
     return Scaffold(
       backgroundColor: colorScheme.surfaceContainerLowest,
@@ -55,13 +57,7 @@ class _TransactionPortraitViewState extends State<TransactionPortraitView> {
         backgroundColor: colorScheme.surface,
         elevation: 0,
         scrolledUnderElevation: 1,
-        title: Text(
-          'Transactions',
-          style: textTheme.titleLarge?.copyWith(
-            fontWeight: FontWeight.w700,
-            color: colorScheme.onSurface,
-          ),
-        ),
+        title: AppText.titleLarge('Transactions'),
         centerTitle: false,
         actions: [
           IconButton(
@@ -106,10 +102,12 @@ class _TransactionPortraitViewState extends State<TransactionPortraitView> {
                                 .read<TransactionCubit>()
                                 .getTransactionList(),
                             child: ListView.separated(
-                              padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
+                              padding: EdgeInsets.all(
+                                AppConstant.horizontalGap16,
+                              ),
                               itemCount: filtered.length,
                               separatorBuilder: (_, _) =>
-                                  const SizedBox(height: 10),
+                                  SizedBox(height: AppConstant.verticalGap8),
                               itemBuilder: (context, index) =>
                                   TransactionCard(entity: filtered[index]),
                             ),
@@ -149,19 +147,14 @@ class _EmptyView extends StatelessWidget {
               color: colorScheme.outlineVariant,
             ),
             const SizedBox(height: 16),
-            Text(
+            AppText.titleLarge(
               isSearchActive ? 'No results found' : 'No transactions yet',
-              style: textTheme.titleMedium?.copyWith(
-                color: colorScheme.onSurfaceVariant,
-                fontWeight: FontWeight.w600,
-              ),
             ),
             const SizedBox(height: 8),
-            Text(
+            AppText.titleLarge(
               isSearchActive
                   ? 'Try a different search term.'
                   : 'Pull down to refresh and load transactions.',
-              style: textTheme.bodySmall?.copyWith(color: colorScheme.outline),
               textAlign: TextAlign.center,
             ),
           ],
@@ -184,7 +177,7 @@ class _ErrorView extends StatelessWidget {
 
     return Center(
       child: Padding(
-        padding: const EdgeInsets.all(40),
+        padding: EdgeInsets.all(AppConstant.horizontalGap20),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
@@ -202,7 +195,7 @@ class _ErrorView extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 20),
-            Text(
+            AppText.titleLarge(
               'Something went wrong',
               style: textTheme.titleMedium?.copyWith(
                 fontWeight: FontWeight.w700,
@@ -214,7 +207,10 @@ class _ErrorView extends StatelessWidget {
             FilledButton.icon(
               onPressed: onRetry,
               icon: const Icon(Icons.refresh_rounded, size: 18),
-              label: const Text('Retry'),
+              label: AppText.titleLarge(
+                'Retry',
+                color: context.colors.onPrimary,
+              ),
               style: FilledButton.styleFrom(
                 padding: const EdgeInsets.symmetric(
                   horizontal: 28,
