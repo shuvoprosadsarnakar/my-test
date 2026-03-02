@@ -21,7 +21,7 @@ import '../../data/repository_impl/transaction/transaction_repository_impl.dart'
 import '../../domain/repository/transaction/transaction_repository.dart'
     as _i578;
 import '../../domain/use_cases/transaction/get_transaction_list_use_case.dart'
-    as _i596;
+    as _i129;
 import '../../presentation/route/app_router.dart' as _i615;
 import '../../presentation/route/auth_guard.dart' as _i774;
 import '../../presentation/screen/auth/cubits/auth_cubit.dart' as _i656;
@@ -79,11 +79,11 @@ extension GetItInjectableX on _i174.GetIt {
         gh<_i637.TransactionRemoteDataSource>(),
       ),
     );
-    gh.singleton<_i596.GetTransactionListUseCase>(
-      () => _i596.GetTransactionListUseCase(gh<_i578.TransactionRepository>()),
+    gh.singleton<_i129.GetTransactionListUseCase>(
+      () => _i129.GetTransactionListUseCase(gh<_i578.TransactionRepository>()),
     );
     gh.factory<_i44.TransactionCubit>(
-      () => _i44.TransactionCubit(gh<_i596.GetTransactionListUseCase>()),
+      () => _i44.TransactionCubit(gh<_i129.GetTransactionListUseCase>()),
     );
     return this;
   }

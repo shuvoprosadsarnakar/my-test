@@ -9,8 +9,8 @@
 // coverage:ignore-file
 
 // ignore_for_file: no_leading_underscores_for_library_prefixes
-import 'package:auto_route/auto_route.dart' as _i7;
-import 'package:flutter/material.dart' as _i8;
+import 'package:auto_route/auto_route.dart' as _i6;
+import 'package:flutter/material.dart' as _i7;
 import 'package:tsl_flutter_template/presentation/screen/auth/login_screen.dart'
     as _i1;
 import 'package:tsl_flutter_template/presentation/screen/splash/splash_screen.dart'
@@ -19,20 +19,18 @@ import 'package:tsl_flutter_template/presentation/screen/transaction/transaction
     as _i4;
 import 'package:tsl_flutter_template/presentation/screen/transaction_details/transaction_details_screen.dart'
     as _i3;
-import 'package:tsl_flutter_template/presentation/screen/widget_screen/widget_screen.dart'
-    as _i6;
 import 'package:tsl_flutter_template/presentation/widgets/others/widgets.dart'
     as _i5;
 
 /// generated route for
 /// [_i1.LoginScreen]
-class LoginRoute extends _i7.PageRouteInfo<void> {
-  const LoginRoute({List<_i7.PageRouteInfo>? children})
+class LoginRoute extends _i6.PageRouteInfo<void> {
+  const LoginRoute({List<_i6.PageRouteInfo>? children})
     : super(LoginRoute.name, initialChildren: children);
 
   static const String name = 'LoginRoute';
 
-  static _i7.PageInfo page = _i7.PageInfo(
+  static _i6.PageInfo page = _i6.PageInfo(
     name,
     builder: (data) {
       return const _i1.LoginScreen();
@@ -42,13 +40,13 @@ class LoginRoute extends _i7.PageRouteInfo<void> {
 
 /// generated route for
 /// [_i2.SplashScreen]
-class SplashRoute extends _i7.PageRouteInfo<void> {
-  const SplashRoute({List<_i7.PageRouteInfo>? children})
+class SplashRoute extends _i6.PageRouteInfo<void> {
+  const SplashRoute({List<_i6.PageRouteInfo>? children})
     : super(SplashRoute.name, initialChildren: children);
 
   static const String name = 'SplashRoute';
 
-  static _i7.PageInfo page = _i7.PageInfo(
+  static _i6.PageInfo page = _i6.PageInfo(
     name,
     builder: (data) {
       return const _i2.SplashScreen();
@@ -58,13 +56,13 @@ class SplashRoute extends _i7.PageRouteInfo<void> {
 
 /// generated route for
 /// [_i3.TransactionDetailsScreen]
-class TransactionDetailsRoute extends _i7.PageRouteInfo<void> {
-  const TransactionDetailsRoute({List<_i7.PageRouteInfo>? children})
+class TransactionDetailsRoute extends _i6.PageRouteInfo<void> {
+  const TransactionDetailsRoute({List<_i6.PageRouteInfo>? children})
     : super(TransactionDetailsRoute.name, initialChildren: children);
 
   static const String name = 'TransactionDetailsRoute';
 
-  static _i7.PageInfo page = _i7.PageInfo(
+  static _i6.PageInfo page = _i6.PageInfo(
     name,
     builder: (data) {
       return const _i3.TransactionDetailsScreen();
@@ -74,13 +72,13 @@ class TransactionDetailsRoute extends _i7.PageRouteInfo<void> {
 
 /// generated route for
 /// [_i4.TransactionScreen]
-class TransactionRoute extends _i7.PageRouteInfo<void> {
-  const TransactionRoute({List<_i7.PageRouteInfo>? children})
+class TransactionRoute extends _i6.PageRouteInfo<void> {
+  const TransactionRoute({List<_i6.PageRouteInfo>? children})
     : super(TransactionRoute.name, initialChildren: children);
 
   static const String name = 'TransactionRoute';
 
-  static _i7.PageInfo page = _i7.PageInfo(
+  static _i6.PageInfo page = _i6.PageInfo(
     name,
     builder: (data) {
       return const _i4.TransactionScreen();
@@ -90,12 +88,12 @@ class TransactionRoute extends _i7.PageRouteInfo<void> {
 
 /// generated route for
 /// [_i5.WebViewScreen]
-class WebViewRoute extends _i7.PageRouteInfo<WebViewRouteArgs> {
+class WebViewRoute extends _i6.PageRouteInfo<WebViewRouteArgs> {
   WebViewRoute({
     required String url,
     required String appbarTitle,
-    _i8.Key? key,
-    List<_i7.PageRouteInfo>? children,
+    _i7.Key? key,
+    List<_i6.PageRouteInfo>? children,
   }) : super(
          WebViewRoute.name,
          args: WebViewRouteArgs(url: url, appbarTitle: appbarTitle, key: key),
@@ -104,7 +102,7 @@ class WebViewRoute extends _i7.PageRouteInfo<WebViewRouteArgs> {
 
   static const String name = 'WebViewRoute';
 
-  static _i7.PageInfo page = _i7.PageInfo(
+  static _i6.PageInfo page = _i6.PageInfo(
     name,
     builder: (data) {
       final args = data.argsAs<WebViewRouteArgs>();
@@ -128,7 +126,7 @@ class WebViewRouteArgs {
 
   final String appbarTitle;
 
-  final _i8.Key? key;
+  final _i7.Key? key;
 
   @override
   String toString() {
@@ -146,20 +144,4 @@ class WebViewRouteArgs {
 
   @override
   int get hashCode => url.hashCode ^ appbarTitle.hashCode ^ key.hashCode;
-}
-
-/// generated route for
-/// [_i6.WidgetsScreen]
-class WidgetsRoute extends _i7.PageRouteInfo<void> {
-  const WidgetsRoute({List<_i7.PageRouteInfo>? children})
-    : super(WidgetsRoute.name, initialChildren: children);
-
-  static const String name = 'WidgetsRoute';
-
-  static _i7.PageInfo page = _i7.PageInfo(
-    name,
-    builder: (data) {
-      return const _i6.WidgetsScreen();
-    },
-  );
 }
