@@ -1,0 +1,60 @@
+name: tsl_flutter_template
+description: A Very Good Project created by Very Good CLI.
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  auto_route: ^10.2.0
+  bloc: ^9.1.0
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  flutter_localizations:
+    sdk: flutter
+  freezed_annotation: ^3.1.0
+  get_it: ^9.2.0
+  google_fonts: ^6.3.3
+  injectable: ^2.5.1
+  injectable_generator: ^2.8.1
+  intl: ^0.20.2
+  freezed: ^3.2.3
+  json_annotation: ^4.9.0
+  logger: ^2.6.2
+  mocktail: ^1.0.4
+  dio: ^5.9.0
+  retrofit: ^4.9.1
+  gap: ^3.0.1
+  auto_size_text: ^3.0.0
+  flutter_svg: ^2.2.3
+  flutter_lints: ^6.0.0
+  shared_preferences: ^2.5.3
+  flutter_screenutil: ^5.9.3
+  connectivity_plus: ^7.0.0
+  flutter_gen: ^5.12.0
+  webview_flutter: ^4.13.0
+  url_launcher: ^6.3.2
+
+  # Support package
+  virnavi_common_sdk: ^0.0.1
+  virnavi_isar_e2m: ^0.0.1
+
+dev_dependencies:
+  auto_route_generator: ^10.2.5
+  bloc_test: ^10.0.0
+  build_runner: ^2.7.1
+  flutter_test:
+    sdk: flutter
+  json_serializable: ^6.11.1
+  retrofit_generator: ^10.2.0
+  flutter_gen_runner: ^5.12.0
+  very_good_analysis: ^10.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+
+  assets:
+    - assets/images/
