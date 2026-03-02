@@ -20,7 +20,8 @@ import '../../data/repository_impl/transaction/transaction_repository_impl.dart'
     as _i723;
 import '../../domain/repository/transaction/transaction_repository.dart'
     as _i578;
-import '../../domain/use_cases/user/get_user_list_use_case.dart' as _i596;
+import '../../domain/use_cases/transaction/get_transaction_list_use_case.dart'
+    as _i596;
 import '../../presentation/route/app_router.dart' as _i615;
 import '../../presentation/route/auth_guard.dart' as _i774;
 import '../../presentation/screen/auth/cubits/auth_cubit.dart' as _i656;
