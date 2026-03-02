@@ -4,7 +4,7 @@ password: 1234
 
 ###
 App follows clean architecture principles and separates code into three layers: data, domain and presentation. On the limited time
-provide I was able to complete the following tasks:
+provided I was able to complete the following tasks:
  - login, validate form inputs, generate and persist session token 
  - logout, remove session token 
  - show transaction as list 
