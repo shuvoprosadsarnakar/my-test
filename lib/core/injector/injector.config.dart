@@ -48,11 +48,11 @@ extension GetItInjectableX on _i174.GetIt {
       instanceName: 'unauthenticated',
       registerFor: {_staging},
     );
-    gh.factory<_i656.AuthCubit>(
-      () => _i656.AuthCubit(gh<_i558.FlutterSecureStorage>()),
-    );
     gh.factory<_i774.AuthGuard>(
       () => _i774.AuthGuard(gh<_i558.FlutterSecureStorage>()),
+    );
+    gh.factory<_i656.AuthCubit>(
+      () => _i656.AuthCubit(gh<_i558.FlutterSecureStorage>()),
     );
     gh.singleton<_i361.Dio>(
       () => networkModule.authenticatedDio,

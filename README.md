@@ -17,7 +17,7 @@ This uses flutter_bloc for state management, auto_route for navigation and injec
 
 ## Notes
 
-The codebase is structured for testability and maintainability. Unit and widget tests were scoped out due to time constraints but the architecture is fully test-ready.
+The codebase is structured for testability and maintainability. I have written a unit test file for auth cubit but due to time constraints I was unable to run it.
 
 ### Security issues 🔴
 1. Hardcoded credentials in source
