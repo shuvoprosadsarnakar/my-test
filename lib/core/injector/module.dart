@@ -1,4 +1,5 @@
 import 'package:dio/dio.dart';
+import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:injectable/injectable.dart';
 import 'package:tsl_flutter_template/core/env/env.dart';
 import 'package:tsl_flutter_template/data/data_source/base/backend_error_interceptor.dart';
@@ -35,4 +36,12 @@ abstract class NetworkModule {
   @Named(DioClientType.authenticated)
   @singleton
   Dio get authenticatedDio => _createBaseDio(baseURL);
+
+  @singleton
+  FlutterSecureStorage get secureStorage => const FlutterSecureStorage(
+    aOptions: AndroidOptions(),
+    iOptions: IOSOptions(
+      accessibility: KeychainAccessibility.first_unlock_this_device,
+    ),
+  );
 }

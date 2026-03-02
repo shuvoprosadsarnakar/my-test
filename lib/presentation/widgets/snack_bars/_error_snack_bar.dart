@@ -10,7 +10,7 @@ class ErrorSnackBar extends SnackBar {
     Duration? duration,
   }) : super(
          backgroundColor: context.colors.error,
-         content: AppText.displayMedium(
+         content: AppText.titleLarge(
            message,
            style: const TextStyle(
              color: Colors.white,

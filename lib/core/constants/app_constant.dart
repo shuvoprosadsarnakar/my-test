@@ -29,4 +29,6 @@ class AppConstant {
   /// icons
   static double get iconSize => 24.sp;
   static double get iconPadding4 => 4.r;
+
+  static const kSessionTokenKey = 'session_token';
 }

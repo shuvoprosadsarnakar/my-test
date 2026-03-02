@@ -12,40 +12,40 @@ part of 'base_entity.dart';
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
-mixin _$UserEntity {
+mixin _$TransactionEntity {
 
- String get name; String get email; String get address; String get city; double get latitude; double get longitude;
-/// Create a copy of UserEntity
+ int get userId; int get id; String get title; String get body;
+/// Create a copy of TransactionEntity
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
 @pragma('vm:prefer-inline')
-$UserEntityCopyWith<UserEntity> get copyWith => _$UserEntityCopyWithImpl<UserEntity>(this as UserEntity, _$identity);
+$TransactionEntityCopyWith<TransactionEntity> get copyWith => _$TransactionEntityCopyWithImpl<TransactionEntity>(this as TransactionEntity, _$identity);
 
 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UserEntity&&(identical(other.name, name) || other.name == name)&&(identical(other.email, email) || other.email == email)&&(identical(other.address, address) || other.address == address)&&(identical(other.city, city) || other.city == city)&&(identical(other.latitude, latitude) || other.latitude == latitude)&&(identical(other.longitude, longitude) || other.longitude == longitude));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TransactionEntity&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.body, body) || other.body == body));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,name,email,address,city,latitude,longitude);
+int get hashCode => Object.hash(runtimeType,userId,id,title,body);
 
 @override
 String toString() {
-  return 'UserEntity(name: $name, email: $email, address: $address, city: $city, latitude: $latitude, longitude: $longitude)';
+  return 'TransactionEntity(userId: $userId, id: $id, title: $title, body: $body)';
 }
 
 
 }
 
 /// @nodoc
-abstract mixin class $UserEntityCopyWith<$Res>  {
-  factory $UserEntityCopyWith(UserEntity value, $Res Function(UserEntity) _then) = _$UserEntityCopyWithImpl;
+abstract mixin class $TransactionEntityCopyWith<$Res>  {
+  factory $TransactionEntityCopyWith(TransactionEntity value, $Res Function(TransactionEntity) _then) = _$TransactionEntityCopyWithImpl;
 @useResult
 $Res call({
- String name, String email, String address, String city, double latitude, double longitude
+ int userId, int id, String title, String body
 });
 
 
@@ -53,32 +53,30 @@ $Res call({
 
 }
 /// @nodoc
-class _$UserEntityCopyWithImpl<$Res>
-    implements $UserEntityCopyWith<$Res> {
-  _$UserEntityCopyWithImpl(this._self, this._then);
+class _$TransactionEntityCopyWithImpl<$Res>
+    implements $TransactionEntityCopyWith<$Res> {
+  _$TransactionEntityCopyWithImpl(this._self, this._then);
 
-  final UserEntity _self;
-  final $Res Function(UserEntity) _then;
+  final TransactionEntity _self;
+  final $Res Function(TransactionEntity) _then;
 
-/// Create a copy of UserEntity
+/// Create a copy of TransactionEntity
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? name = null,Object? email = null,Object? address = null,Object? city = null,Object? latitude = null,Object? longitude = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? userId = null,Object? id = null,Object? title = null,Object? body = null,}) {
   return _then(_self.copyWith(
-name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
-as String,email: null == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
-as String,address: null == address ? _self.address : address // ignore: cast_nullable_to_non_nullable
-as String,city: null == city ? _self.city : city // ignore: cast_nullable_to_non_nullable
-as String,latitude: null == latitude ? _self.latitude : latitude // ignore: cast_nullable_to_non_nullable
-as double,longitude: null == longitude ? _self.longitude : longitude // ignore: cast_nullable_to_non_nullable
-as double,
+userId: null == userId ? _self.userId : userId // ignore: cast_nullable_to_non_nullable
+as int,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String,body: null == body ? _self.body : body // ignore: cast_nullable_to_non_nullable
+as String,
   ));
 }
 
 }
 
 
-/// Adds pattern-matching-related methods to [UserEntity].
-extension UserEntityPatterns on UserEntity {
+/// Adds pattern-matching-related methods to [TransactionEntity].
+extension TransactionEntityPatterns on TransactionEntity {
 /// A variant of `map` that fallback to returning `orElse`.
 ///
 /// It is equivalent to doing:
@@ -91,10 +89,10 @@ extension UserEntityPatterns on UserEntity {
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _UserEntity value)?  $default,{required TResult orElse(),}){
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _TransactionEntity value)?  $default,{required TResult orElse(),}){
 final _that = this;
 switch (_that) {
-case _UserEntity() when $default != null:
+case _TransactionEntity() when $default != null:
 return $default(_that);case _:
   return orElse();
 
@@ -113,10 +111,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _UserEntity value)  $default,){
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _TransactionEntity value)  $default,){
 final _that = this;
 switch (_that) {
-case _UserEntity():
+case _TransactionEntity():
 return $default(_that);case _:
   throw StateError('Unexpected subclass');
 
@@ -134,10 +132,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _UserEntity value)?  $default,){
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _TransactionEntity value)?  $default,){
 final _that = this;
 switch (_that) {
-case _UserEntity() when $default != null:
+case _TransactionEntity() when $default != null:
 return $default(_that);case _:
   return null;
 
@@ -155,10 +153,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String name,  String email,  String address,  String city,  double latitude,  double longitude)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int userId,  int id,  String title,  String body)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
-case _UserEntity() when $default != null:
-return $default(_that.name,_that.email,_that.address,_that.city,_that.latitude,_that.longitude);case _:
+case _TransactionEntity() when $default != null:
+return $default(_that.userId,_that.id,_that.title,_that.body);case _:
   return orElse();
 
 }
@@ -176,10 +174,10 @@ return $default(_that.name,_that.email,_that.address,_that.city,_that.latitude,_
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String name,  String email,  String address,  String city,  double latitude,  double longitude)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int userId,  int id,  String title,  String body)  $default,) {final _that = this;
 switch (_that) {
-case _UserEntity():
-return $default(_that.name,_that.email,_that.address,_that.city,_that.latitude,_that.longitude);case _:
+case _TransactionEntity():
+return $default(_that.userId,_that.id,_that.title,_that.body);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -196,10 +194,10 @@ return $default(_that.name,_that.email,_that.address,_that.city,_that.latitude,_
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String name,  String email,  String address,  String city,  double latitude,  double longitude)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int userId,  int id,  String title,  String body)?  $default,) {final _that = this;
 switch (_that) {
-case _UserEntity() when $default != null:
-return $default(_that.name,_that.email,_that.address,_that.city,_that.latitude,_that.longitude);case _:
+case _TransactionEntity() when $default != null:
+return $default(_that.userId,_that.id,_that.title,_that.body);case _:
   return null;
 
 }
@@ -210,48 +208,46 @@ return $default(_that.name,_that.email,_that.address,_that.city,_that.latitude,_
 /// @nodoc
 
 
-class _UserEntity implements UserEntity {
-  const _UserEntity({required this.name, required this.email, required this.address, required this.city, required this.latitude, required this.longitude});
+class _TransactionEntity implements TransactionEntity {
+  const _TransactionEntity({required this.userId, required this.id, required this.title, required this.body});
   
 
-@override final  String name;
-@override final  String email;
-@override final  String address;
-@override final  String city;
-@override final  double latitude;
-@override final  double longitude;
+@override final  int userId;
+@override final  int id;
+@override final  String title;
+@override final  String body;
 
-/// Create a copy of UserEntity
+/// Create a copy of TransactionEntity
 /// with the given fields replaced by the non-null parameter values.
 @override @JsonKey(includeFromJson: false, includeToJson: false)
 @pragma('vm:prefer-inline')
-_$UserEntityCopyWith<_UserEntity> get copyWith => __$UserEntityCopyWithImpl<_UserEntity>(this, _$identity);
+_$TransactionEntityCopyWith<_TransactionEntity> get copyWith => __$TransactionEntityCopyWithImpl<_TransactionEntity>(this, _$identity);
 
 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UserEntity&&(identical(other.name, name) || other.name == name)&&(identical(other.email, email) || other.email == email)&&(identical(other.address, address) || other.address == address)&&(identical(other.city, city) || other.city == city)&&(identical(other.latitude, latitude) || other.latitude == latitude)&&(identical(other.longitude, longitude) || other.longitude == longitude));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TransactionEntity&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.body, body) || other.body == body));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,name,email,address,city,latitude,longitude);
+int get hashCode => Object.hash(runtimeType,userId,id,title,body);
 
 @override
 String toString() {
-  return 'UserEntity(name: $name, email: $email, address: $address, city: $city, latitude: $latitude, longitude: $longitude)';
+  return 'TransactionEntity(userId: $userId, id: $id, title: $title, body: $body)';
 }
 
 
 }
 
 /// @nodoc
-abstract mixin class _$UserEntityCopyWith<$Res> implements $UserEntityCopyWith<$Res> {
-  factory _$UserEntityCopyWith(_UserEntity value, $Res Function(_UserEntity) _then) = __$UserEntityCopyWithImpl;
+abstract mixin class _$TransactionEntityCopyWith<$Res> implements $TransactionEntityCopyWith<$Res> {
+  factory _$TransactionEntityCopyWith(_TransactionEntity value, $Res Function(_TransactionEntity) _then) = __$TransactionEntityCopyWithImpl;
 @override @useResult
 $Res call({
- String name, String email, String address, String city, double latitude, double longitude
+ int userId, int id, String title, String body
 });
 
 
@@ -259,24 +255,22 @@ $Res call({
 
 }
 /// @nodoc
-class __$UserEntityCopyWithImpl<$Res>
-    implements _$UserEntityCopyWith<$Res> {
-  __$UserEntityCopyWithImpl(this._self, this._then);
+class __$TransactionEntityCopyWithImpl<$Res>
+    implements _$TransactionEntityCopyWith<$Res> {
+  __$TransactionEntityCopyWithImpl(this._self, this._then);
 
-  final _UserEntity _self;
-  final $Res Function(_UserEntity) _then;
+  final _TransactionEntity _self;
+  final $Res Function(_TransactionEntity) _then;
 
-/// Create a copy of UserEntity
+/// Create a copy of TransactionEntity
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? name = null,Object? email = null,Object? address = null,Object? city = null,Object? latitude = null,Object? longitude = null,}) {
-  return _then(_UserEntity(
-name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
-as String,email: null == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
-as String,address: null == address ? _self.address : address // ignore: cast_nullable_to_non_nullable
-as String,city: null == city ? _self.city : city // ignore: cast_nullable_to_non_nullable
-as String,latitude: null == latitude ? _self.latitude : latitude // ignore: cast_nullable_to_non_nullable
-as double,longitude: null == longitude ? _self.longitude : longitude // ignore: cast_nullable_to_non_nullable
-as double,
+@override @pragma('vm:prefer-inline') $Res call({Object? userId = null,Object? id = null,Object? title = null,Object? body = null,}) {
+  return _then(_TransactionEntity(
+userId: null == userId ? _self.userId : userId // ignore: cast_nullable_to_non_nullable
+as int,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String,body: null == body ? _self.body : body // ignore: cast_nullable_to_non_nullable
+as String,
   ));
 }
 

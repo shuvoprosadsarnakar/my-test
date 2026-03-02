@@ -36,6 +36,7 @@ dependencies:
   flutter_gen: ^5.12.0
   webview_flutter: ^4.13.0
   url_launcher: ^6.3.2
+  flutter_secure_storage: ^10.0.0
 
   # Support package
   virnavi_common_sdk: ^0.0.1
