@@ -1,7 +1,7 @@
 ## Login Credentials
 | Field | Value |
 |-------|-------|
-| Email | brain@station.com |
+| Email | shuvo.com |
 | PIN | 1234 |
 
 ## Overview
