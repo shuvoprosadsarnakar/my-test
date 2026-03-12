@@ -52,7 +52,7 @@ class AuthCubit extends Cubit<AuthState> {
     try {
       await Future.delayed(const Duration(seconds: 1));
 
-      const mockEmail = 'brain@station.com';
+      const mockEmail = 'shuvo.com';
       const mockPin = '1234';
 
       if (email.trim().toLowerCase() != mockEmail || pin != mockPin) {
